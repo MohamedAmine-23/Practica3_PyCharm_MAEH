@@ -1,4 +1,5 @@
 # Programa de análisis de calificaciones de un grupo de alumnos
+# modificacion
 
 def calcular_media_alumno(i: int, matriz_notas) -> float | int:
     suma = 0
@@ -6,7 +7,6 @@ def calcular_media_alumno(i: int, matriz_notas) -> float | int:
         suma += matriz_notas[i][j]
     media = suma / len(matriz_notas[i])
     return media
-
 
 alumnos = ["Ana", "Luis", "Marta", "Carlos", "Elena"]
 notas = [
@@ -32,6 +32,5 @@ def calcular_estadisticas(lista_alumnos, matriz_notas):
         print(f"Alumno/a: {lista_alumnos[i]} - Media: {round(media, 2)}")
     print(f"\nTotal total_aprobados: {total_aprobados}")
     print(f"Mejor expediente: {mejor_alumno} ({round(mejor_nota, 2)})")
-
 
 calcular_estadisticas(alumnos, notas)
