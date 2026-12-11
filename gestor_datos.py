@@ -34,3 +34,4 @@ def calcular_estadisticas(lista_alumnos, matriz_notas):
     print(f"Mejor expediente: {mejor_alumno} ({round(mejor_nota, 2)})")
 
 calcular_estadisticas(alumnos, notas)
+
